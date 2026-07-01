@@ -34,6 +34,9 @@ module.exports = async (req, res) => {
         max_tokens: 1500,
         system,
         messages,
+        tools: [
+          { type: 'web_search_20250305', name: 'web_search' }
+        ],
       }),
     });
 
